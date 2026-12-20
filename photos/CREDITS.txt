@@ -1,0 +1,11 @@
+Portraits from unsplash.com, free to use under the Unsplash License (https://unsplash.com/license).
+w1  Mathilda Khoo       https://unsplash.com/photos/vLR0YP_otCo
+w2  Jovan Vasiljević    https://unsplash.com/photos/Oo2lH6rGUpA
+w3  Danie Franco        https://unsplash.com/photos/f49XhYbpiA0
+w4  William Priess      https://unsplash.com/photos/lro8O7Z5z3w
+w5  Sẹ́gun Toríọlá       https://unsplash.com/photos/AlTGUc1o2Rc
+m1  Junaid Aziz         https://unsplash.com/photos/ugsZLJLS56w
+m2  Melvin Ankrah       https://unsplash.com/photos/fEY925P2GlQ
+m3  Sharon Manuel Joy   https://unsplash.com/photos/AhYRTmsZRBw
+m4  Ahmed Elnokrashy    https://unsplash.com/photos/LYE99m0TMQU
+Fonts: Noto families, Bodoni Moda, Hanken Grotesk (SIL Open Font License, via Google Fonts).
